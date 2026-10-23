@@ -1,4 +1,4 @@
-# SQL Data Warehouse Project
+# Advance SQL Data Warehouse Project
 
 A SQL Server data warehouse built end-to-end following the **Medallion Architecture** (Bronze → Silver → Gold). Raw CSV exports from a CRM and an ERP system are ingested, cleaned/standardized, and modeled into a star schema that's ready for reporting, ad-hoc SQL analysis, and machine learning.
 
